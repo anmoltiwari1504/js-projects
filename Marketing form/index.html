@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="container">
+    <form >
+      <h2>Marketing Form </h2>
+   <div>
+     <div class="input-box">
+      <input id="input1" type="text">
+      <label>Full Name </label>
+    </div>
+    <p class="error">!Enter the name</p>
+
+   </div>
+   <div >
+     <div class="input-box">
+      <input id="email" type="email">
+      <label>Work Email </label>
+    </div>
+    <p class="error">!Enter the Email</p>
+     <div class="input-box">
+      <input   class="phone" onwheel="this.blur()" type="number">
+      <label>Phone Number</label>
+    </div>
+    <p class="error">!Enter the phone number</p>
+   </div>
+   <div class="line"></div>
+   <div class="box1">
+     <div class="input-box">
+       <p class="pcom">Company Name</p>
+       <input class="inp" type="name">
+      </div>
+      <div class="size">
+        <p>Company size</p>
+        <select class="select" name="" id="">
+          <option value="10">1-10Employee</option>
+          <option value="50">11-50Employee</option>
+          <option value="200">51-200Employee</option>
+          <option value="1000">200-1000Employee</option>
+        </select>
+      </div>
+    </div>
+    <div class="line1"></div>
+     <div class="box1">
+       <div class="Industry">
+      <p>Industry</p>
+      <select id="Industry" name="Industry" id="">
+        <option value="select">Select...</option>
+        <option value="Technology">Technology</option>
+        <option value="Helthcare">Heathcare</option>
+        <option value="finance">finance</option>
+        <option value="retails">Retails & E- commerce </option>
+        <option value="Education">Education</option>
+        <option value="other">Other</option>
+      </select>
+
+   </div>
+   <div class="budget">
+      <p>Monthly Budget</p>
+      <select id="budget" name="budget" id="">
+        <option value="">50k</option>
+        <option value="">1 lakh</option>
+        <option value="">5 lakh</option>
+
+      </select>
+   </div>
+
+     </div>
+     <div class="line1"></div>
+     <div class="box1">
+       <div class="first">
+         <h5>MARKETING INTERESTS</h5>
+         <div class="second">
+           <label class="mark"  >
+             <input class="inputt" type="checkbox" name="" id="">Seo
+            </label>
+            <label class="mark"  >
+              <input class="inputt"  type="checkbox" name="" id="">Paid Ads
+            </label>
+            <label class="mark gap"  >
+              <input class="inputt" type="checkbox" name="" id="">Social Media
+            </label>
+            <label class="mark gap"  >
+              <input class="inputt" type="checkbox" name="" id="">Email marketing 
+            </label>
+            <label class="mark gap"  >
+              <input class="inputt" type="checkbox" name="" id="">Content strategy
+            </label>
+            <label class="mark"  >
+              <input class="inputt" type="checkbox" name="" id="">Analytics
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="line1"></div>
+
+     <h6>Tell us about your goal </h6>
+     <textarea class="text" cols="2" rows="5" id=""></textarea>
+
+     <button type="submit">Submit</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
